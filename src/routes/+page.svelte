@@ -24,9 +24,7 @@
         {@const project = projects[0]}
         <a
             use:spotlight
-            href={project.url}
-            target="_blank"
-            rel="noopener noreferrer"
+            href="/projects/{project.slug}"
             class="project-card group relative flex flex-col sm:flex-row rounded-2xl overflow-hidden border border-shine/[0.2] dark:border-shine/[0.12] hover:border-shine/[0.45] dark:hover:border-shine/[0.3] transition-colors duration-200"
         >
             <div class="spotlight" aria-hidden="true"></div>
@@ -55,7 +53,7 @@
                     <p
                         class="font-ui text-base text-lightSlate/80 dark:text-darkSlate/80 mt-2 leading-relaxed"
                     >
-                        {project.description}
+                        {project.short_description}
                     </p>
                 </div>
 
@@ -81,9 +79,7 @@
                 <li>
                     <a
                         use:spotlight
-                        href={project.url}
-                        target="_blank"
-                        rel="noopener noreferrer"
+                        href="/projects/{project.slug}"
                         class="project-card group relative flex flex-col h-full rounded-2xl overflow-hidden border border-shine/[0.2] dark:border-shine/[0.12] hover:border-shine/[0.45] dark:hover:border-shine/[0.3] transition-colors duration-200"
                     >
                         <div class="spotlight" aria-hidden="true"></div>
@@ -110,7 +106,7 @@
                                 <p
                                     class="font-ui text-sm text-lightSlate/80 dark:text-darkSlate/80 mt-1 leading-relaxed"
                                 >
-                                    {project.description}
+                                    {project.short_description}
                                 </p>
                             </div>
 
